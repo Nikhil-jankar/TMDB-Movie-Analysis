@@ -3,7 +3,7 @@ import pandas as pd
 import time
 import matplotlib.pyplot as plt
 
-api_key = "a7795229066b3ef9eb27248440da7def"
+api_key = "YOUR_API_KEY_HERE"
 
 all_movies = []
 
